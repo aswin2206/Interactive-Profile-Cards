@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Professional Profile Cards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>👥 Team Profiles</h1>
+  <button id="addProfileBtn">➕ Add Profile</button>
+
+  <div id="cardContainer"></div>
+
+  <!-- Modal Form -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h2>Add New Profile</h2>
+      <div class="avatar-preview" id="avatarPreview">?</div>
+      <form id="profileForm">
+        <input type="text" id="nameInput" placeholder="Full Name" required>
+        <input type="text" id="roleInput" placeholder="Role / Position" required>
+        <button type="submit" class="submitBtn">Add Profile</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Main script as ES module -->
+  <script type="module" src="main.js"></script>
+</body>
+</html>
